@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# 允许主流搜索与 AI 搜索抓取，用于 GEO（生成式引擎优化）收录
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# 站点地图：https://dongyifan804-bot.github.io/photo-to-video/sitemap.xml
+Sitemap: https://dongyifan804-bot.github.io/photo-to-video/sitemap.xml
